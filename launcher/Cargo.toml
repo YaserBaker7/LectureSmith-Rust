@@ -1,0 +1,13 @@
+[package]
+name = "lecturesmith-rust-launcher"
+version = "5.0.0"
+edition = "2021"
+
+[[bin]]
+name = "LectureSmithRust"
+path = "src/main.rs"
+
+[profile.release]
+panic = "abort"
+opt-level = "s"
+strip = true
